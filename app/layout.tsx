@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Karan Singh | Finance, Investment & Automation",
-  description: "Karan Singh — finance, investments, FP&A, controlling, automation and AI.",
+  description: "Finance professional working across investment research, FP&A, controlling, automation and AI.",
   openGraph: { title: "Karan Singh | Finance, Investment & Automation", description: "Finance systems, investment research and automation." },
 };
 
